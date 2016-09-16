@@ -3,3 +3,4 @@
 * Add possibility to add callback on close for notifications
 * Update tests
 * Add detailed doc
+* Add jasmine clock to test that notifications is closed after timeout
